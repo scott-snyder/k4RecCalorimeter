@@ -1,0 +1,11 @@
+Bottom: 07f422d30c2c2edb06f201555cd5829e4606af31
+Top:    3e27c6b91327b1678fe40cb66c13282cf79e105f
+Author: Bohdan Dudar <bohdan96@gmail.com>
+Date:   2026-11-13 21:49:24 +0100
+
+Add CreateTruthLinks test for 27 synthetic cases
+
+The check compares the linked MC particles and weights of every hit and
+cluster against hard-coded expected values. Cases 4, 6, 18, 19 and 24
+are known to fail; the test fails if any case deviates from that list.
+CreateTruthLinks.md documents the expected links case by case.
