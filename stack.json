@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "8732aaeddb88a17934849e9ae618bbd7900fcade",
-  "head": "cb2e5ef7289e11c31537a137a805245d3b9feed2",
+  "prev": "f1fc115279e733399b7b9182c0407ced4ce25bda",
+  "head": "d2ea9b6ad4df0bad5ab1742a6d1769e3c5869fee",
   "applied": [
     "nocron",
     "timeout",
@@ -9,12 +9,12 @@
     "ci",
     "add-createtruthlinks-test-for",
     "hhtest",
-    "k4geo-noclone"
+    "k4geo-noclone",
+    "cellposIndex",
+    "createCaloCells"
   ],
   "unapplied": [
     "no-ci",
-    "cellposIndex",
-    "createCaloCells",
     "discrit-wip",
     "discrit2-wip",
     "discrit3-wip",
@@ -49,14 +49,14 @@
     "k4geo-noclone": {
       "oid": "cb2e5ef7289e11c31537a137a805245d3b9feed2"
     },
-    "no-ci": {
-      "oid": "2fa33a4c71e9c13db6c00346c892011b8ec23804"
-    },
     "cellposIndex": {
-      "oid": "4892d0ed56bbdd733e39cf18d057fb2104efa663"
+      "oid": "c8f9cba7f03b6d2d3f04ad0e650f3ec8d09a669d"
     },
     "createCaloCells": {
-      "oid": "989a8e37fc757bf5f9970023999865f4ba21d448"
+      "oid": "d2ea9b6ad4df0bad5ab1742a6d1769e3c5869fee"
+    },
+    "no-ci": {
+      "oid": "2fa33a4c71e9c13db6c00346c892011b8ec23804"
     },
     "discrit-wip": {
       "oid": "b801b2a675e0e569eb6aceea9267b4f9049179ac"
