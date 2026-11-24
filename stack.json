@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "7df32f7e152f5cb0f0f161a3c18d1201a87dd19d",
-  "head": "3f90fc3bb93b8d21aca7812724c53ed67dae6f96",
+  "prev": "ae78ca30415b6750d24e2014339f9ddbe29f892a",
+  "head": "7f00366851e0861055a7c24bc7219c56e3e22aa0",
   "applied": [
     "nocron",
     "timeout",
@@ -14,7 +14,8 @@
     "createCaloCells",
     "sortcells",
     "sortlinks",
-    "sortnoise"
+    "sortnoise",
+    "refresh-temp"
   ],
   "unapplied": [
     "no-ci",
@@ -63,6 +64,9 @@
     },
     "sortnoise": {
       "oid": "3f90fc3bb93b8d21aca7812724c53ed67dae6f96"
+    },
+    "refresh-temp": {
+      "oid": "7f00366851e0861055a7c24bc7219c56e3e22aa0"
     },
     "no-ci": {
       "oid": "2fa33a4c71e9c13db6c00346c892011b8ec23804"
