@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "ae78ca30415b6750d24e2014339f9ddbe29f892a",
-  "head": "7f00366851e0861055a7c24bc7219c56e3e22aa0",
+  "prev": "d20799e95f77ab03aec35ab4c90feaaaec8a0b87",
+  "head": "b18c63c09bff24a7407d38a3c636f15200bb58cf",
   "applied": [
     "nocron",
     "timeout",
@@ -14,8 +14,7 @@
     "createCaloCells",
     "sortcells",
     "sortlinks",
-    "sortnoise",
-    "refresh-temp"
+    "sortnoise"
   ],
   "unapplied": [
     "no-ci",
@@ -54,19 +53,16 @@
       "oid": "c8f9cba7f03b6d2d3f04ad0e650f3ec8d09a669d"
     },
     "createCaloCells": {
-      "oid": "d2ea9b6ad4df0bad5ab1742a6d1769e3c5869fee"
+      "oid": "3ebe05c43cac90abb147dffd3d5f82e02d275f50"
     },
     "sortcells": {
-      "oid": "3f0dfb2e92bafb3cedd1673fedd1df8bd3ef208a"
+      "oid": "f7183f200c704e8d2e11b2f1c3e582c33e6eaf0f"
     },
     "sortlinks": {
-      "oid": "cf309a00a7306139d9841856236554ef69500b05"
+      "oid": "178bd4de156e8bb3a268c85e0decdf902d5ea664"
     },
     "sortnoise": {
-      "oid": "3f90fc3bb93b8d21aca7812724c53ed67dae6f96"
-    },
-    "refresh-temp": {
-      "oid": "7f00366851e0861055a7c24bc7219c56e3e22aa0"
+      "oid": "b18c63c09bff24a7407d38a3c636f15200bb58cf"
     },
     "no-ci": {
       "oid": "2fa33a4c71e9c13db6c00346c892011b8ec23804"
