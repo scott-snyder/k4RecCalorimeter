@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "d20799e95f77ab03aec35ab4c90feaaaec8a0b87",
-  "head": "b18c63c09bff24a7407d38a3c636f15200bb58cf",
+  "prev": "1529a49ce7e00e8b6191bc2f7fd7979bd28b4f16",
+  "head": "2b9b66def1093a93b4b42924679b597d9b1e88dc",
   "applied": [
     "nocron",
     "timeout",
@@ -14,11 +14,11 @@
     "createCaloCells",
     "sortcells",
     "sortlinks",
-    "sortnoise"
+    "sortnoise",
+    "discrit-wip"
   ],
   "unapplied": [
     "no-ci",
-    "discrit-wip",
     "discrit2-wip",
     "discrit3-wip",
     "subdetVolman2",
@@ -64,11 +64,11 @@
     "sortnoise": {
       "oid": "b18c63c09bff24a7407d38a3c636f15200bb58cf"
     },
+    "discrit-wip": {
+      "oid": "2b9b66def1093a93b4b42924679b597d9b1e88dc"
+    },
     "no-ci": {
       "oid": "2fa33a4c71e9c13db6c00346c892011b8ec23804"
-    },
-    "discrit-wip": {
-      "oid": "b801b2a675e0e569eb6aceea9267b4f9049179ac"
     },
     "discrit2-wip": {
       "oid": "5704aa351f472137d2b89039d6b5868ffcb6c8b7"
