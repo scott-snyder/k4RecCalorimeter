@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "f1fc115279e733399b7b9182c0407ced4ce25bda",
-  "head": "d2ea9b6ad4df0bad5ab1742a6d1769e3c5869fee",
+  "prev": "7df32f7e152f5cb0f0f161a3c18d1201a87dd19d",
+  "head": "3f90fc3bb93b8d21aca7812724c53ed67dae6f96",
   "applied": [
     "nocron",
     "timeout",
@@ -11,16 +11,16 @@
     "hhtest",
     "k4geo-noclone",
     "cellposIndex",
-    "createCaloCells"
+    "createCaloCells",
+    "sortcells",
+    "sortlinks",
+    "sortnoise"
   ],
   "unapplied": [
     "no-ci",
     "discrit-wip",
     "discrit2-wip",
     "discrit3-wip",
-    "sortcells",
-    "sortlinks",
-    "sortnoise",
     "subdetVolman2",
     "subdetVolman",
     "diag-wip",
@@ -55,6 +55,15 @@
     "createCaloCells": {
       "oid": "d2ea9b6ad4df0bad5ab1742a6d1769e3c5869fee"
     },
+    "sortcells": {
+      "oid": "3f0dfb2e92bafb3cedd1673fedd1df8bd3ef208a"
+    },
+    "sortlinks": {
+      "oid": "cf309a00a7306139d9841856236554ef69500b05"
+    },
+    "sortnoise": {
+      "oid": "3f90fc3bb93b8d21aca7812724c53ed67dae6f96"
+    },
     "no-ci": {
       "oid": "2fa33a4c71e9c13db6c00346c892011b8ec23804"
     },
@@ -66,15 +75,6 @@
     },
     "discrit3-wip": {
       "oid": "fafd2371d4b03950e7ff31f78aa477551db91f91"
-    },
-    "sortcells": {
-      "oid": "235c19eae1394d7a2ebfd2cd1f988dc2026c7c6d"
-    },
-    "sortlinks": {
-      "oid": "ac6e8c6ad865626f94d8a13b5c3b5d4d6dd1d86a"
-    },
-    "sortnoise": {
-      "oid": "13daf3fe38915e41439350830dc1663d7ebfadf7"
     },
     "subdetVolman2": {
       "oid": "a7b2d7bb2446d624fa95c7a05df7f2d69f8fc5c6"
