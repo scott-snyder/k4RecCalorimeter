@@ -1,12 +1,11 @@
 {
   "version": 5,
-  "prev": "f1cad7d55e7d448e900b5da418a49be2acf1724e",
-  "head": "88f5dbe71b33c40916b122f30d27ea43779a5fd4",
+  "prev": "fef8d946a4b93a0ec99c8e42ba3a2c2641dfea32",
+  "head": "1805d9d484da49470e53246d85f115ccaf0eae1a",
   "applied": [
     "nocron",
     "timeout",
-    "createTopoCluster",
-    "add-createtruthlinks-test-for"
+    "createTopoCluster"
   ],
   "unapplied": [
     "ci",
@@ -36,9 +35,6 @@
     },
     "createTopoCluster": {
       "oid": "1805d9d484da49470e53246d85f115ccaf0eae1a"
-    },
-    "add-createtruthlinks-test-for": {
-      "oid": "88f5dbe71b33c40916b122f30d27ea43779a5fd4"
     },
     "ci": {
       "oid": "3dee2c8e34d7ad3251417315db728682030d8cd1"
