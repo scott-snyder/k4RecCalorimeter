@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "c070e4d7a148e9be2be3aef6aa310185d7f62558",
-  "head": "e9f6a4f5e72b2dde1e444e565805a791caf3a15c",
+  "prev": "cc9d7977ffbf9b935d771357153cb00933741f11",
+  "head": "a1b1dd18e2f1c1fc71dcea015bea7fc8cd20d3cc",
   "applied": [
     "nocron",
     "timeout",
@@ -12,13 +12,13 @@
     "createCaloCells",
     "sortcells",
     "sortlinks",
-    "sortnoise"
+    "sortnoise",
+    "discrit-wip",
+    "discrit2-wip",
+    "discrit3-wip"
   ],
   "unapplied": [
     "ci",
-    "discrit-wip",
-    "discrit2-wip",
-    "discrit3-wip",
     "no-ci",
     "subdetVolman2",
     "subdetVolman",
@@ -57,17 +57,17 @@
     "sortnoise": {
       "oid": "e9f6a4f5e72b2dde1e444e565805a791caf3a15c"
     },
-    "ci": {
-      "oid": "3dee2c8e34d7ad3251417315db728682030d8cd1"
-    },
     "discrit-wip": {
-      "oid": "2b9b66def1093a93b4b42924679b597d9b1e88dc"
+      "oid": "ff5344afdf17f389c503a91015daa99a0f8aa464"
     },
     "discrit2-wip": {
-      "oid": "d2858f6ee6b480046ea1c267454612c909017845"
+      "oid": "0e6f4497d44cd12fee6963ededb27ddfdf81ead7"
     },
     "discrit3-wip": {
-      "oid": "039a3a4c64e42bdf68215337c560a196c6d72a7d"
+      "oid": "a1b1dd18e2f1c1fc71dcea015bea7fc8cd20d3cc"
+    },
+    "ci": {
+      "oid": "3dee2c8e34d7ad3251417315db728682030d8cd1"
     },
     "no-ci": {
       "oid": "2fa33a4c71e9c13db6c00346c892011b8ec23804"
