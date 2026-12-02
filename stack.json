@@ -1,13 +1,15 @@
 {
   "version": 5,
-  "prev": "cc9d7977ffbf9b935d771357153cb00933741f11",
-  "head": "a1b1dd18e2f1c1fc71dcea015bea7fc8cd20d3cc",
+  "prev": "d2d1d826c3182692b8c5f97cd7e6e591f46f93ba",
+  "head": "5c99d7da1581de8fda08d9385513006b83bae19e",
   "applied": [
     "nocron",
     "timeout",
     "createTopoCluster",
     "hhtest",
-    "k4geo-noclone",
+    "k4geo-noclone"
+  ],
+  "unapplied": [
     "cellposIndex",
     "createCaloCells",
     "sortcells",
@@ -15,9 +17,7 @@
     "sortnoise",
     "discrit-wip",
     "discrit2-wip",
-    "discrit3-wip"
-  ],
-  "unapplied": [
+    "discrit3-wip",
     "ci",
     "no-ci",
     "subdetVolman2",
