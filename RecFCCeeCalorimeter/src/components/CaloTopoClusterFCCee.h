@@ -167,8 +167,6 @@ private:
    *   @param[in] usedCells, map of used cells (CellID -> cluster ID)
    *   @param[in] clusters, map that is filled with clusterID pointing to the associated cells, in a pair of
    *              cluster index and cell collection
-   *   @param[in] clusterMembers, map (cluster ID -> set of CellIDs) that is filled by the algorithm to keep track of
-   * clustered cells
    *   @param[in] allowClusterMerge, bool to allow for clusters to be merged
    *   return vector of cellID of found neighbours
    */
@@ -179,7 +177,6 @@ private:
                                           const std::vector<FastCell>& allCells,
                                           CellsMap& allCellsMap,
                                           FastClusterMap& clusters,
-                                          std::vector<std::unordered_set<CellID>>& clusterMembers,
                                           bool allowClusterMerge) const;
   // clang-format on
 
