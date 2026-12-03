@@ -1,12 +1,13 @@
 {
   "version": 5,
-  "prev": "afd83522ecb6b164b93375c5a91693d7b52b00a7",
-  "head": "1d5ac4f11ecef29e1f176788e30f489111c3e33a",
+  "prev": "824ad0dbc43c4b962aebce3d722a182db72f440e",
+  "head": "b7e3b9044d6e8e2e49be8910f1cc6fc4ff70a66c",
   "applied": [
     "nocron",
     "timeout",
     "createTopoCluster",
-    "createTopoCluster2"
+    "createTopoCluster2",
+    "ci"
   ],
   "unapplied": [
     "hhtest",
@@ -19,7 +20,6 @@
     "discrit-wip",
     "discrit2-wip",
     "discrit3-wip",
-    "ci",
     "no-ci",
     "subdetVolman2",
     "subdetVolman",
@@ -39,6 +39,9 @@
     },
     "createTopoCluster2": {
       "oid": "1d5ac4f11ecef29e1f176788e30f489111c3e33a"
+    },
+    "ci": {
+      "oid": "b7e3b9044d6e8e2e49be8910f1cc6fc4ff70a66c"
     },
     "hhtest": {
       "oid": "27692bd65a33d858897fca6508c71c88ded23d33"
@@ -69,9 +72,6 @@
     },
     "discrit3-wip": {
       "oid": "a1b1dd18e2f1c1fc71dcea015bea7fc8cd20d3cc"
-    },
-    "ci": {
-      "oid": "3dee2c8e34d7ad3251417315db728682030d8cd1"
     },
     "no-ci": {
       "oid": "2fa33a4c71e9c13db6c00346c892011b8ec23804"
