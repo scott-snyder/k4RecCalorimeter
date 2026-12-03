@@ -5,7 +5,6 @@
 #include <memory>
 #include <numeric>
 #include <unordered_map>
-#include <unordered_set>
 #include <vector>
 
 // k4geo
@@ -358,8 +357,6 @@ StatusCode CaloTopoClusterFCCee::buildClusters(const std::vector<FastCell>& seed
   if (msgLevel() <= MSG::VERBOSE)
     verbose() << "Initial number of seeds to loop over: " << seedCells.size() << endmsg;
 
-  std::vector<std::unordered_set<CellID>> clusterMembers;
-  clusterMembers.reserve(1000);
   clusters.reserve(1000);
 
   // loop over every seeds in calo to build a cluster (or merge with another cluster if appropriate)
@@ -382,14 +379,9 @@ StatusCode CaloTopoClusterFCCee::buildClusters(const std::vector<FastCell>& seed
     cluster.back().type = 1;
 
     cellState = -clusterId - 1;
-    if (clusterMembers.size() <= clusterId) {
-      clusterMembers.resize(clusterId + 1);
-    }
-    clusterMembers.at(clusterId).insert(seedId);
 
     std::vector<std::vector<CellID>> nextNeighbours(100);
-    nextNeighbours[0] =
-        searchForNeighbours(seedId, clusterId, m_neighbourSigma, allCells, allCellsMap, clusters, clusterMembers, true);
+    nextNeighbours[0] = searchForNeighbours(seedId, clusterId, m_neighbourSigma, allCells, allCellsMap, clusters, true);
     if (msgLevel() <= MSG::VERBOSE)
       verbose() << "Found " << nextNeighbours[0].size() << " neighbours.." << endmsg;
 
@@ -410,7 +402,7 @@ StatusCode CaloTopoClusterFCCee::buildClusters(const std::vector<FastCell>& seed
         if (msgLevel() <= MSG::VERBOSE)
           verbose() << "Next neighbours assigned to cluster ID: " << clusterId << endmsg;
         std::vector<CellID> additionalNeighbours =
-            searchForNeighbours(id, clusterId, m_neighbourSigma, allCells, allCellsMap, clusters, clusterMembers, true);
+            searchForNeighbours(id, clusterId, m_neighbourSigma, allCells, allCellsMap, clusters, true);
         nextNeighbours[it].insert(nextNeighbours[it].end(), additionalNeighbours.begin(), additionalNeighbours.end());
       }
       if (msgLevel() <= MSG::VERBOSE)
@@ -428,8 +420,8 @@ StatusCode CaloTopoClusterFCCee::buildClusters(const std::vector<FastCell>& seed
           if (msgLevel() <= MSG::VERBOSE)
             verbose() << "Add neighbours of " << cID << " in last round with thr = " << m_lastNeighbourSigma.value()
                       << " x sigma." << endmsg;
-          std::vector<CellID> lastNeighbours = searchForNeighbours(cID, clusterId, m_lastNeighbourSigma, allCells,
-                                                                   allCellsMap, clusters, clusterMembers, false);
+          std::vector<CellID> lastNeighbours =
+              searchForNeighbours(cID, clusterId, m_lastNeighbourSigma, allCells, allCellsMap, clusters, false);
         }
       }
     }
@@ -446,7 +438,6 @@ auto CaloTopoClusterFCCee::searchForNeighbours(
     const std::vector<FastCell>& allCells,
     CellsMap& allCellsMap,
     FastClusterMap& clusters,
-    std::vector<std::unordered_set<CellID>>& clusterMembers,
     bool allowClusterMerge) const -> std::vector<CellID>
 {
   // clang-format on
@@ -493,10 +484,6 @@ auto CaloTopoClusterFCCee::searchForNeighbours(
         cluster.push_back(hit);
         cluster.back().type = cellType;
         cellState = -clusterID - 1;
-        if (clusterMembers.size() <= clusterID) {
-          clusterMembers.resize(clusterID + 1);
-        }
-        clusterMembers.at(clusterID).insert(neighbourID);
         additionalNeighbours.emplace_back(neighbourID);
       } else {
         if (msgLevel() <= MSG::VERBOSE)
@@ -511,7 +498,6 @@ auto CaloTopoClusterFCCee::searchForNeighbours(
 
       FastCluster& src = clusters.at(clusterID);
       FastCluster& dst = clusters.at(targetCluster);
-      std::unordered_set<CellID>& dstMembers = clusterMembers.at(targetCluster);
 
       if (msgLevel() <= MSG::VERBOSE) {
         verbose() << "Neighbour " << neighbourID << " was found in cluster " << targetCluster << ", cluster "
@@ -522,17 +508,12 @@ auto CaloTopoClusterFCCee::searchForNeighbours(
 
       // merge all cells
       for (const FastCell& c : src) {
-
         allCellsMap.find(c.cellID) = -targetCluster - 1;
-
-        if (dstMembers.insert(c.cellID).second) {
-          dst.push_back(c);
-        }
+        dst.push_back(c);
       }
 
       clusters.at(clusterID).clear();
       clusters.at(clusterID).shrink_to_fit();
-      clusterMembers.at(clusterID).clear();
       // changed clusterId -> if more neighbours are found, correct assignment
       clusterID = targetCluster;
       // found neighbour for next search
