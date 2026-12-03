@@ -381,8 +381,7 @@ StatusCode CaloTopoClusterFCCee::buildClusters(const std::vector<FastCell>& seed
     cellState = -clusterId - 1;
 
     std::vector<std::vector<CellID>> nextNeighbours(100);
-    nextNeighbours[0] =
-        searchForNeighbours(seedId, clusterId, m_neighbourSigma, allCells, allCellsMap, clusters, true);
+    nextNeighbours[0] = searchForNeighbours(seedId, clusterId, m_neighbourSigma, allCells, allCellsMap, clusters, true);
     if (msgLevel() <= MSG::VERBOSE)
       verbose() << "Found " << nextNeighbours[0].size() << " neighbours.." << endmsg;
 
@@ -421,8 +420,8 @@ StatusCode CaloTopoClusterFCCee::buildClusters(const std::vector<FastCell>& seed
           if (msgLevel() <= MSG::VERBOSE)
             verbose() << "Add neighbours of " << cID << " in last round with thr = " << m_lastNeighbourSigma.value()
                       << " x sigma." << endmsg;
-          std::vector<CellID> lastNeighbours = searchForNeighbours(cID, clusterId, m_lastNeighbourSigma, allCells,
-                                                                   allCellsMap, clusters, false);
+          std::vector<CellID> lastNeighbours =
+              searchForNeighbours(cID, clusterId, m_lastNeighbourSigma, allCells, allCellsMap, clusters, false);
         }
       }
     }
