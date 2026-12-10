@@ -1,13 +1,14 @@
 {
   "version": 5,
-  "prev": "3b79ced7a3fc2512f25447bcdf75eb0af4be8961",
-  "head": "f5d25e5293d53dc734fe47c35f1f5b281aef254a",
+  "prev": "3c27ff0beac6e1c8c1ff57213f4bd30f0af71b39",
+  "head": "4591761fc560c56d725623d35cf7fdb6b8275fe9",
   "applied": [
     "nocron",
     "timeout",
     "createTopoCluster",
     "hhtest",
-    "k4geo-noclone"
+    "k4geo-noclone",
+    "no-ci"
   ],
   "unapplied": [
     "cellposIndex",
@@ -18,7 +19,6 @@
     "discrit-wip",
     "discrit2-wip",
     "discrit3-wip",
-    "no-ci",
     "ci",
     "subdetVolman2",
     "subdetVolman",
@@ -41,6 +41,9 @@
     },
     "k4geo-noclone": {
       "oid": "f5d25e5293d53dc734fe47c35f1f5b281aef254a"
+    },
+    "no-ci": {
+      "oid": "4591761fc560c56d725623d35cf7fdb6b8275fe9"
     },
     "cellposIndex": {
       "oid": "5dc52e838404ac4e8574df648dc16508d4b9af94"
@@ -65,9 +68,6 @@
     },
     "discrit3-wip": {
       "oid": "8fdd4d8dde8ff386507f6cae5f7bfe1feca26d70"
-    },
-    "no-ci": {
-      "oid": "44186b11e1f6602b3375d27b436f9b81325f8efc"
     },
     "ci": {
       "oid": "b330eb92b98d6a3b9606e082ea301a4aadd74c8e"
