@@ -1,18 +1,18 @@
 {
   "version": 5,
-  "prev": "e536c4e1c3ef4b86ab09d0f2c37c9449a6e7bcba",
-  "head": "998922568d550ea656fa9e9ea6d025e4758e64fd",
+  "prev": "a6d7b1650097356f240dcd718bb48879ccf6f744",
+  "head": "568e64d98c00122bc90b3b2a0f88201e9304fd51",
   "applied": [
     "nocron",
     "timeout",
     "createTopoCluster",
     "hhtest",
     "k4geo-noclone",
-    "no-ci"
+    "no-ci",
+    "cellposIndex",
+    "createCaloCells"
   ],
   "unapplied": [
-    "cellposIndex",
-    "createCaloCells",
     "sortcells",
     "sortlinks",
     "sortnoise",
@@ -46,10 +46,10 @@
       "oid": "998922568d550ea656fa9e9ea6d025e4758e64fd"
     },
     "cellposIndex": {
-      "oid": "5dc52e838404ac4e8574df648dc16508d4b9af94"
+      "oid": "eb16dd27dd91daf83a0fe4a1872ddc04863c983e"
     },
     "createCaloCells": {
-      "oid": "821dbd8a11822551827a0ea2b41b2bdd1ede3bca"
+      "oid": "568e64d98c00122bc90b3b2a0f88201e9304fd51"
     },
     "sortcells": {
       "oid": "cabfbc151a07bd9e162ef623bda334784c0a40fe"
