@@ -144,7 +144,7 @@ StatusCode CaloTopoClusterFCCee::execute(const EventContext&) const {
     outClusterCells = m_clusterCellsCollection.createAndPut();
   }
 
-  // get input collection with calorimeter cells and build cell cache and flat cell map
+  // build the vector of the cells to cluster (with the position of the EDM hits in the input collections) and the list of calorimeter IDs
   std::vector<FastCell> allCells;
   allCells.reserve(2000000);
   std::vector<int> caloIDs;
@@ -206,9 +206,9 @@ StatusCode CaloTopoClusterFCCee::execute(const EventContext&) const {
   debug() << "Number of seeds found                                : " << seedCellsVec.size() << endmsg;
 
   // build clusters (find neighbouring cells)
-  // cluster maps clusterID to a FastCluster (vector of FastCells)
   debug() << "Building clusters" << endmsg;
 
+  // clusters: vector of FastClusters (vectors of FastCells) indexed by cluster ID
   FastClusterMap clusters;
   StatusCode sc = buildClusters(seedCellsVec, allCells, allCellsMap, clusters);
 
