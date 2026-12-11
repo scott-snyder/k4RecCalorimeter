@@ -151,8 +151,8 @@ private:
    *   @param[in] seedCells, seed cells sorted by decreasing energy (vector of FastCells)
    *   @param[in] allCells, all the cells to be clustered (vector of FastCells)
    *   @param[in,out] allCellsMap, state of each cell (not clustered, or index of its cluster), updated by the algorithm
-   *   @param[out] clusters, clusters filled by the algorithm (vector of FastClusters indexed by cluster ID; the clusters
-   *              merged into another one are left empty)
+   *   @param[out] clusters, clusters filled by the algorithm (vector of FastClusters indexed by cluster ID;
+   *    the clusters merged into another one are left empty)
    */
   // clang-format off
   StatusCode buildClusters(const std::vector<FastCell>& seedCells,
@@ -167,10 +167,12 @@ private:
    *   @param[in] nSigma, the signal/noise ratio to be exceeded by the neighbouring cell to be added to cluster
    *   @param[in] allCells, all the cells to be clustered (vector of FastCells)
    *   @param[in] usedCells, map of used cells (CellID -> cluster ID)
-   *   @param[in,out] allCellsMap, state of each cell, updated when cells are added to the cluster or clusters are merged
-   *   @param[in,out] clusters, clusters (vector of FastClusters indexed by cluster ID), to which the neighbours are added
+   *   @param[in,out] allCellsMap, state of each cell, updated when cells are
+   *    added to the cluster or clusters are merged
+   *   @param[in,out] clusters, clusters (vector of FastClusters indexed by cluster ID),
+   *    to which the neighbours are added
    *   @param[in] allowClusterMerge, bool to allow for clusters to be merged
-   *   return vector of cellID of found neighbours
+   *   returns vector of cellID of found neighbours
    */
   // clang-format off
   std::vector<CellID> searchForNeighbours(const CellID cellID,

@@ -144,7 +144,8 @@ StatusCode CaloTopoClusterFCCee::execute(const EventContext&) const {
     outClusterCells = m_clusterCellsCollection.createAndPut();
   }
 
-  // build the vector of the cells to cluster (with the position of the EDM hits in the input collections) and the list of calorimeter IDs
+  // build the vector of the cells to cluster (with the position of the EDM hits
+  // in the input collections) and the list of calorimeter IDs
   std::vector<FastCell> allCells;
   allCells.reserve(2000000);
   std::vector<int> caloIDs;
