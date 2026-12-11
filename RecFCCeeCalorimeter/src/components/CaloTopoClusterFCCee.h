@@ -48,7 +48,7 @@ namespace DDSegmentation {
  *  5. In the last step the neighbours that did not exceed the threshold the first time are tested on
  * "lastNeighbourSigma". In case that a neighbour is found that has already been assigned to another cluster, both
  * clusters are merged and assigned to the "older" clusterID, this is the one originating from a higher seed energy. The
- * iteration over neighburing cellIDs is continued.
+ * iteration over neighbouring cellIDs is continued.
  *
  *  @author Coralie Neubueser
  *  @author Giovanni Marchiori - algorithm rewritten for significant speed-up
@@ -143,14 +143,16 @@ private:
   };
 
   /** Build clusters from the found seeds.
-   * First the function initialises a cluster in the preClusterCollection for the seed cells,
+   * First the function initialises a cluster for each seed cell not yet assigned to a cluster,
    * then it calls the CaloTopoClusterFCCee::searchForNeighbours function to retrieve the vector of next cellIDs to add
-   * and loop over to find neighbours. The iteration of search for neighbours is continued until no more neihgbours are
+   * and loop over to find neighbours. The iteration of search for neighbours is continued until no more neighbours are
    * found. Then a last round of adding neighbouring cells to the cluster is run where the parameter lastNeighbourSigma
    * is applied.
-   *   @param[in] seedCells, collection of seeding cells (vector of fastcells)
-   *   @param[in] allCells, collection of all cells (map cellID -> fastcell)
-   *   @param[in] clusters, collection of clusters to be filled by the algorithm (map of clusterID -> FastCluster)
+   *   @param[in] seedCells, seed cells sorted by decreasing energy (vector of FastCells)
+   *   @param[in] allCells, all the cells to be clustered (vector of FastCells)
+   *   @param[in,out] allCellsMap, state of each cell (not clustered, or index of its cluster), updated by the algorithm
+   *   @param[out] clusters, clusters filled by the algorithm (vector of FastClusters indexed by cluster ID;
+   *    the clusters merged into another one are left empty)
    */
   // clang-format off
   StatusCode buildClusters(const std::vector<FastCell>& seedCells,
@@ -161,14 +163,16 @@ private:
 
   /** Search for neighbours and add them to cluster collection
    *   @param[in] cellID, the cell ID for which to find the neighbours
-   *   @param[in] clusterID, the current cluster ID
+   *   @param[in,out] clusterID, the current cluster ID (changed to that of the other cluster if the two are merged)
    *   @param[in] nSigma, the signal/noise ratio to be exceeded by the neighbouring cell to be added to cluster
-   *   @param[in] allCells, map of all cells (CellID -> FastCell)
+   *   @param[in] allCells, all the cells to be clustered (vector of FastCells)
    *   @param[in] usedCells, map of used cells (CellID -> cluster ID)
-   *   @param[in] clusters, map that is filled with clusterID pointing to the associated cells, in a pair of
-   *              cluster index and cell collection
+   *   @param[in,out] allCellsMap, state of each cell, updated when cells are
+   *    added to the cluster or clusters are merged
+   *   @param[in,out] clusters, clusters (vector of FastClusters indexed by cluster ID),
+   *    to which the neighbours are added
    *   @param[in] allowClusterMerge, bool to allow for clusters to be merged
-   *   return vector of cellID of found neighbours
+   *   returns vector of cellID of found neighbours
    */
   // clang-format off
   std::vector<CellID> searchForNeighbours(const CellID cellID,
@@ -248,9 +252,10 @@ private:
   // pointer to the segmentation object
   dd4hep::DDSegmentation::Segmentation* m_segmentation = nullptr;
 
-  /// General decoder to encode the calorimeter sub-system to determine which
-  /// positions tool to use
+  /// Decoder of the system field of the cell IDs (systemEncoding), used to find the calorimeters of the input cells
+  /// (for the cell indexer) and the clusters with cells in more than one calorimeter
   std::optional<dd4hep::DDSegmentation::BitFieldCoder> m_decoder;
+  /// Index of the system field in m_decoder
   int m_indexSystem;
 };
 #endif /* RECFCCEECALORIMETER_CALOTOPOCLUSTERFCCEE_H */
