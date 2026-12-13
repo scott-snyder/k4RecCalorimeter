@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "abdf5672650d4211638af8d55f09f47ea1a190f7",
-  "head": "51094bfccad3de06fad32dfdc43a410460d12d75",
+  "prev": "bab95e00418f5c8e89251a085a53b9d7d4bb4884",
+  "head": "80739c1ca11b0d55ad4aadf0bee7162ddb400616",
   "applied": [
     "xtalk",
     "timeout",
@@ -9,7 +9,8 @@
     "k4geo-noclone",
     "createCaloCells",
     "cellposIndex",
-    "nocron"
+    "nocron",
+    "no-ci"
   ],
   "unapplied": [
     "discrit-wip",
@@ -50,6 +51,9 @@
     },
     "nocron": {
       "oid": "51094bfccad3de06fad32dfdc43a410460d12d75"
+    },
+    "no-ci": {
+      "oid": "80739c1ca11b0d55ad4aadf0bee7162ddb400616"
     },
     "discrit-wip": {
       "oid": "47897756bde8df086b5d6171b3ded6aa5b737fbc"

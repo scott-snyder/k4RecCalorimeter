@@ -1,0 +1,6 @@
+Bottom: 99c25f4c09be3ed6958beaeb6af96c95be48a9c3
+Top:    29081698b02addb75135feeabb86c2a978f2294b
+Author: scott snyder <snyder@bnl.gov>
+Date:   2026-10-28 05:16:42 -0400
+
+Disable CI on push.
