@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "53498f4089486f9ddb1ee5cdff542a369698ddc3",
-  "head": "ba0a425b45d7bb40564444887aa8e56bb91a9250",
+  "prev": "ba0afa4cb1479bb93e9097193e411c6455579cc0",
+  "head": "b3426892c374332f6db55a71a15ac71dd8111306",
   "applied": [
     "xtalk",
     "timeout",
@@ -17,8 +17,6 @@
     "repnoise",
     "discrit-wip",
     "discrit2-wip",
-    "discrit-wip-1",
-    "discrit2-wip-1",
     "discrit3-wip"
   ],
   "unapplied": [
@@ -76,14 +74,8 @@
     "discrit2-wip": {
       "oid": "403983e13a31002cf9cb5b07d22894d96e1a71d0"
     },
-    "discrit-wip-1": {
-      "oid": "69723a71ab56470d1877590e70aa27b34035a0ad"
-    },
-    "discrit2-wip-1": {
-      "oid": "07a6fe6c931d4b8d7f951c3439f07aa975a698c3"
-    },
     "discrit3-wip": {
-      "oid": "ba0a425b45d7bb40564444887aa8e56bb91a9250"
+      "oid": "b3426892c374332f6db55a71a15ac71dd8111306"
     },
     "subdetVolman2": {
       "oid": "6c24507f962a9f54f076012000a6b6ca937724cd"
