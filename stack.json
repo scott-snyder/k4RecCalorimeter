@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "94312b61d95bcdd9e5d3ee7557fad05ac8c2383c",
-  "head": "5f9744008493b20f85fa889ced8a22b46c4246f8",
+  "prev": "3f5ad45e90bf687083eeb4e65ed84a66f7f1094d",
+  "head": "eebec791abf2647d1fd0c28cf26144e1c79ffa3d",
   "applied": [
     "xtalk",
     "timeout",
@@ -20,10 +20,11 @@
     "discrit3-wip",
     "move-check",
     "check-deprecated",
-    "check-remove",
+    "check-remove"
+  ],
+  "unapplied": [
     "ci"
   ],
-  "unapplied": [],
   "hidden": [
     "subdetVolman2",
     "subdetVolman",
