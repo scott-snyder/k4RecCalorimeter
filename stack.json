@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "prev": "3f5ad45e90bf687083eeb4e65ed84a66f7f1094d",
+  "prev": "868f2baf8c92c86b39906b5d9a04961bf7c85de2",
   "head": "eebec791abf2647d1fd0c28cf26144e1c79ffa3d",
   "applied": [
     "xtalk",
@@ -22,10 +22,9 @@
     "check-deprecated",
     "check-remove"
   ],
-  "unapplied": [
-    "ci"
-  ],
+  "unapplied": [],
   "hidden": [
+    "ci",
     "subdetVolman2",
     "subdetVolman",
     "FCChh",
