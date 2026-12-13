@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "8643dd4964630808c69f88df22cf20d71baa4028",
-  "head": "1bf77e3a121de7a54e4e714736bd17602d207fe9",
+  "prev": "4efc03f1beca8f02fceba2ef7f2019ad10db4910",
+  "head": "eebec791abf2647d1fd0c28cf26144e1c79ffa3d",
   "applied": [
     "xtalk",
     "timeout",
@@ -19,11 +19,10 @@
     "discrit2-wip",
     "discrit3-wip",
     "move-check",
-    "check-deprecated"
-  ],
-  "unapplied": [
+    "check-deprecated",
     "check-remove"
   ],
+  "unapplied": [],
   "hidden": [
     "subdetVolman2",
     "subdetVolman",
@@ -84,7 +83,7 @@
       "oid": "1bf77e3a121de7a54e4e714736bd17602d207fe9"
     },
     "check-remove": {
-      "oid": "6d2e44971162e72f4317ab3da86ea94dca095f59"
+      "oid": "eebec791abf2647d1fd0c28cf26144e1c79ffa3d"
     },
     "subdetVolman2": {
       "oid": "6c24507f962a9f54f076012000a6b6ca937724cd"
