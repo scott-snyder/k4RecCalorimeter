@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "prev": "ba0afa4cb1479bb93e9097193e411c6455579cc0",
+  "prev": "1793717ca4a1a7239571c2262cdea10658d20514",
   "head": "b3426892c374332f6db55a71a15ac71dd8111306",
   "applied": [
     "xtalk",
@@ -20,13 +20,13 @@
     "discrit3-wip"
   ],
   "unapplied": [
-    "subdetVolman2",
-    "subdetVolman",
     "move-check",
     "check-deprecated",
     "check-remove"
   ],
   "hidden": [
+    "subdetVolman2",
+    "subdetVolman",
     "ci",
     "FCChh",
     "mdutils"
@@ -77,12 +77,6 @@
     "discrit3-wip": {
       "oid": "b3426892c374332f6db55a71a15ac71dd8111306"
     },
-    "subdetVolman2": {
-      "oid": "6c24507f962a9f54f076012000a6b6ca937724cd"
-    },
-    "subdetVolman": {
-      "oid": "fa1a2f4c91506ecddb65af91f3f4c19303bc012c"
-    },
     "move-check": {
       "oid": "a057a7593bd2abc47e44f2ca762ae85f26094495"
     },
@@ -91,6 +85,12 @@
     },
     "check-remove": {
       "oid": "6d2e44971162e72f4317ab3da86ea94dca095f59"
+    },
+    "subdetVolman2": {
+      "oid": "6c24507f962a9f54f076012000a6b6ca937724cd"
+    },
+    "subdetVolman": {
+      "oid": "fa1a2f4c91506ecddb65af91f3f4c19303bc012c"
     },
     "ci": {
       "oid": "6aa186aba4d7e416fe29f7385841e7a44ea9fae4"
