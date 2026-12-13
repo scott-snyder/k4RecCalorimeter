@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "1249d6307308d8251cf929a4575db4834df680d2",
-  "head": "4f6678cea28f38004b2269ed311d7b36c7724904",
+  "prev": "8643dd4964630808c69f88df22cf20d71baa4028",
+  "head": "1bf77e3a121de7a54e4e714736bd17602d207fe9",
   "applied": [
     "xtalk",
     "timeout",
@@ -18,10 +18,10 @@
     "discrit-wip",
     "discrit2-wip",
     "discrit3-wip",
-    "move-check"
+    "move-check",
+    "check-deprecated"
   ],
   "unapplied": [
-    "check-deprecated",
     "check-remove"
   ],
   "hidden": [
@@ -81,7 +81,7 @@
       "oid": "4f6678cea28f38004b2269ed311d7b36c7724904"
     },
     "check-deprecated": {
-      "oid": "a0bbad57e51c49a104e60fafc2ececc24e80c7de"
+      "oid": "1bf77e3a121de7a54e4e714736bd17602d207fe9"
     },
     "check-remove": {
       "oid": "6d2e44971162e72f4317ab3da86ea94dca095f59"
