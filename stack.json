@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "prev": "627d29daf76b2661d44ee04873b8fddc32d9e50f",
+  "prev": "2be141cf8d9b61c0665a5be95808a4b0f57240fa",
   "head": "9d37c9d6b4f3236af4663a1a906dadae08c232f0",
   "applied": [
     "xtalk",
@@ -9,7 +9,6 @@
     "k4geo-noclone"
   ],
   "unapplied": [
-    "createTopoCluster",
     "createCaloCells",
     "cellposIndex",
     "discrit-wip",
@@ -41,9 +40,6 @@
     },
     "k4geo-noclone": {
       "oid": "9d37c9d6b4f3236af4663a1a906dadae08c232f0"
-    },
-    "createTopoCluster": {
-      "oid": "2baedb638821dea5d14d7bb575b535d609bf3fea"
     },
     "createCaloCells": {
       "oid": "7d4775bc1734ae6f1ac1f38387437b334ec5c9bb"
