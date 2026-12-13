@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "prev": "4efc03f1beca8f02fceba2ef7f2019ad10db4910",
+  "prev": "8c0c7ec23bdcbe63b4202706dc52e6fb2267eb36",
   "head": "eebec791abf2647d1fd0c28cf26144e1c79ffa3d",
   "applied": [
     "xtalk",
@@ -26,7 +26,6 @@
   "hidden": [
     "subdetVolman2",
     "subdetVolman",
-    "ci",
     "FCChh",
     "mdutils"
   ],
@@ -90,9 +89,6 @@
     },
     "subdetVolman": {
       "oid": "fa1a2f4c91506ecddb65af91f3f4c19303bc012c"
-    },
-    "ci": {
-      "oid": "6aa186aba4d7e416fe29f7385841e7a44ea9fae4"
     },
     "FCChh": {
       "oid": "00b1211dbc25e379193eddc3c42c2cd2744a54de"
