@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "1793717ca4a1a7239571c2262cdea10658d20514",
-  "head": "b3426892c374332f6db55a71a15ac71dd8111306",
+  "prev": "1249d6307308d8251cf929a4575db4834df680d2",
+  "head": "4f6678cea28f38004b2269ed311d7b36c7724904",
   "applied": [
     "xtalk",
     "timeout",
@@ -17,10 +17,10 @@
     "repnoise",
     "discrit-wip",
     "discrit2-wip",
-    "discrit3-wip"
+    "discrit3-wip",
+    "move-check"
   ],
   "unapplied": [
-    "move-check",
     "check-deprecated",
     "check-remove"
   ],
@@ -78,7 +78,7 @@
       "oid": "b3426892c374332f6db55a71a15ac71dd8111306"
     },
     "move-check": {
-      "oid": "a057a7593bd2abc47e44f2ca762ae85f26094495"
+      "oid": "4f6678cea28f38004b2269ed311d7b36c7724904"
     },
     "check-deprecated": {
       "oid": "a0bbad57e51c49a104e60fafc2ececc24e80c7de"
