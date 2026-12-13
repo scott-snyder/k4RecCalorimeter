@@ -1,10 +1,11 @@
 {
   "version": 5,
-  "prev": "5bceca1df379afceadaee2e7e1f1ad3d1b901e2c",
-  "head": "ad436d8fc0d0675a946e7ac5c7117c465baae3e2",
-  "applied": [],
+  "prev": "6d6feb97683fa78794414fa4a146bbec16301d0d",
+  "head": "efe250076f0c2db38cb2ad8e9260fe114955bb00",
+  "applied": [
+    "xtalk"
+  ],
   "unapplied": [
-    "xtalk",
     "timeout",
     "hhtest",
     "k4geo-noclone",
@@ -30,7 +31,7 @@
   ],
   "patches": {
     "xtalk": {
-      "oid": "36a1ff566bb76b8f644e2cc4588fa42be026b3d9"
+      "oid": "efe250076f0c2db38cb2ad8e9260fe114955bb00"
     },
     "timeout": {
       "oid": "1b7504107b428f53a35b5d9d6f634013ebf9bae7"
