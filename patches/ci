@@ -1,0 +1,6 @@
+Bottom: 8bedb762f03ddb421ec91674439e9ce993bce023
+Top:    475f8ff5aaef5420899cfa58a4415fbbc4098008
+Author: scott snyder <snyder@bnl.gov>
+Date:   2026-10-28 05:18:04 -0400
+
+Run CI for all branches.
