@@ -1,0 +1,6 @@
+Bottom: d3f495c2555fadbf3fc1e3037b70013d7ce05adb
+Top:    99c25f4c09be3ed6958beaeb6af96c95be48a9c3
+Author: scott snyder <snyder@bnl.gov>
+Date:   2026-10-28 05:12:18 -0400
+
+Disable workflows triggered by cron.

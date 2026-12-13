@@ -1,14 +1,15 @@
 {
   "version": 5,
-  "prev": "c1f66671ab316281625467cd2b73ab6211e5bccb",
-  "head": "30477f7fac1e160ce1ecf21a69060d3b013cd940",
+  "prev": "abdf5672650d4211638af8d55f09f47ea1a190f7",
+  "head": "51094bfccad3de06fad32dfdc43a410460d12d75",
   "applied": [
     "xtalk",
     "timeout",
     "hhtest",
     "k4geo-noclone",
     "createCaloCells",
-    "cellposIndex"
+    "cellposIndex",
+    "nocron"
   ],
   "unapplied": [
     "discrit-wip",
@@ -46,6 +47,9 @@
     },
     "cellposIndex": {
       "oid": "30477f7fac1e160ce1ecf21a69060d3b013cd940"
+    },
+    "nocron": {
+      "oid": "51094bfccad3de06fad32dfdc43a410460d12d75"
     },
     "discrit-wip": {
       "oid": "47897756bde8df086b5d6171b3ded6aa5b737fbc"
