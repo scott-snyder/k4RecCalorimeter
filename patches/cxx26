@@ -1,0 +1,9 @@
+Bottom: 8bedb762f03ddb421ec91674439e9ce993bce023
+Top:    8bedb762f03ddb421ec91674439e9ce993bce023
+Author: sss <sss@karma>
+Date:   2026-12-14 12:53:32 -0500
+
+Fix for C++26 compatibility.
+
+std::filesystem::path::string() is deprecated.
+Use native_encoded_string() instead.
