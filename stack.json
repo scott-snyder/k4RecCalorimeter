@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "31a0589689af09f49e1d99bf657d3211dadaa96c",
-  "head": "e5327218fd9ad8edc1aad8852e8819610269c143",
+  "prev": "c3631728afb04c8448696f770f6d8c98ff8a6f83",
+  "head": "fc962585c457fc5ee109114812d040fa009e8e6a",
   "applied": [
     "xtalk",
     "timeout",
@@ -21,8 +21,7 @@
     "move-check",
     "check-deprecated",
     "check-remove",
-    "cxx26",
-    "refresh-temp"
+    "cxx26"
   ],
   "unapplied": [],
   "hidden": [
@@ -88,10 +87,7 @@
       "oid": "eebec791abf2647d1fd0c28cf26144e1c79ffa3d"
     },
     "cxx26": {
-      "oid": "7c562edbe56ff18b0daaa3f9273dec56646b4cd6"
-    },
-    "refresh-temp": {
-      "oid": "e5327218fd9ad8edc1aad8852e8819610269c143"
+      "oid": "fc962585c457fc5ee109114812d040fa009e8e6a"
     },
     "ci": {
       "oid": "5f9744008493b20f85fa889ced8a22b46c4246f8"
