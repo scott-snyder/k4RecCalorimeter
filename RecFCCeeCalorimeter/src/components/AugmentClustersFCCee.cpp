@@ -177,7 +177,11 @@ StatusCode AugmentClustersFCCee::initialize() {
   // record which S-curve parametrisation the theta_<detector>_layer_<i> of the ECAL barrel are corrected with
   if (!m_thetaLayerCorrectionFile.value().empty())
     k4FWCore::putCollectionParameter(m_outClusters.objKey(), "thetaLayerCorrectionFile",
+#if __cplusplus >= 202600
+                                     std::filesystem::path(m_thetaLayerCorrectionFile.value()).filename().native_encoded_string(),
+#else
                                      std::filesystem::path(m_thetaLayerCorrectionFile.value()).filename().string(),
+#endif
                                      this);
 
   return StatusCode::SUCCESS;
