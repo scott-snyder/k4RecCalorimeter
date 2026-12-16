@@ -1,12 +1,14 @@
 {
   "version": 5,
-  "prev": "6e67483c48ee3aa04a469b70868ccdeeafaf0557",
-  "head": "66288e58a54bcbdb4f0955b654d2032ed8d566ff",
+  "prev": "5c02fa52ef9dc7f11e4f7bd6f2475bd25575fb7d",
+  "head": "83023cd054e35df18a59047c073186bb7dbe3487",
   "applied": [
     "nocron",
     "timeout",
     "createTopoCluster",
-    "createTopoCluster2",
+    "createTopoCluster2"
+  ],
+  "unapplied": [
     "hhtest",
     "k4geo-noclone",
     "no-ci",
@@ -17,9 +19,7 @@
     "sortnoise",
     "discrit-wip",
     "discrit2-wip",
-    "discrit3-wip"
-  ],
-  "unapplied": [
+    "discrit3-wip",
     "ci",
     "subdetVolman2",
     "subdetVolman",
