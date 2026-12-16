@@ -1,6 +1,0 @@
-Bottom: a0100113a4b7fe94a75243952d173c6f22f6591a
-Top:    a0100113a4b7fe94a75243952d173c6f22f6591a
-Author: scott snyder <snyder@bnl.gov>
-Date:   2026-07-20 09:08:19 -0400
-
-createTopoCluster: Reduce use of maps.  Some clean up.
